@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "eurega-mcp-server": {
+            "command": "/root/eurega-mcp/start-mcp-debug.sh",
+            "args": [],
+            "env": {
+                "PATH": "/root/eurega-mcp/node_modules/.bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            }
+        }
+    }
+}

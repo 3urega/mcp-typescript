@@ -14,7 +14,7 @@
 		"search-courses": "ts-node ./src/app/scripts/search-courses.ts",
 		"mcp:serve": "ts-node ./src/app/mcp/server.ts",
 		"mcp:inspect": "npx @modelcontextprotocol/inspector ts-node ./src/app/mcp/server.ts",
-		"mcp:inspect:debug": "npx @modelcontextprotocol/inspector ./start-mcp-debug.sh"
+		"mcp:inspect:debug": "npx @modelcontextprotocol/inspector /root/eurega-mcp/start-mcp-debug.sh"
 	},
 	"dependencies": {
 		"@langchain/core": "^0.3.66",
@@ -36,6 +36,7 @@
 		"zod": "^4.0.8"
 	},
 	"devDependencies": {
+		"@codelytv/mcp-client": "^0.7.0",
 		"@codelytv/primitives-type": "^3.1.0",
 		"@faker-js/faker": "^9.9.0",
 		"@next/eslint-plugin-next": "^15.4.3",

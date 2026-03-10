@@ -1,10 +1,10 @@
 {
 	"servers": {
-		"codely-mcp-server": {
-			"command": "npx",
-			"args": ["ts-node", "/Users/rafa.gomez/Code/codely/mcp-course/99-poc/src/app/mcp/server.ts"],
+		"eurega-mcp-server": {
+			"command": "/root/eurega-mcp/start-mcp-debug.sh",
+			"args": [],
 			"env": {
-				"PATH": "/run/current-system/sw/bin"
+				"PATH": "/root/eurega-mcp/node_modules/.bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 			}
 		}
 	}
